@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://oboeffiom-portfoliocom.vercel.app/sitemap.xml
